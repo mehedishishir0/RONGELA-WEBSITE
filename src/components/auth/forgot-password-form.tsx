@@ -73,8 +73,8 @@ export function ForgotPasswordForm() {
               Forgot Your Password?
             </h1>
             <p className="text-[14px] font-normal leading-[22px] text-[#514347]">
-              Enter the email address associated with your Maison Aurelia
-              account and we will send you a secure link to reset your password.
+              Enter the email address associated with your SHIMI account and we
+              will send you a secure link to reset your password.
             </p>
           </div>
 

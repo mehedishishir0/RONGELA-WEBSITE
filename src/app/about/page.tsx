@@ -13,9 +13,9 @@ import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
 
 export const metadata: Metadata = {
-  title: "About Us | Maison Aurelia",
+  title: "About Us | SHIMI",
   description:
-    "Founded in Dhaka with an international atelier sensibility, Maison Aurelia curates authentic skincare, cosmetics, fine jewellery, timepieces, and fluid wardrobe staples.",
+    "Founded in Dhaka with an international atelier sensibility, SHIMI curates authentic skincare, cosmetics, fine jewellery, timepieces, and fluid wardrobe staples.",
 };
 
 const ATELIER_VALUES = [
@@ -66,10 +66,10 @@ export default function AboutPage() {
               Curated for Quiet Confidence
             </h1>
             <p className="pt-1 text-[15px] font-normal leading-[26px] text-[#514347] sm:text-[16px]">
-              Founded in Dhaka with an international atelier sensibility, Maison
-              Aurelia brings together authentic skincare, refined cosmetics,
-              fine jewellery, timepieces, and fluid wardrobe staples under one
-              calm, trustworthy roof.
+              Founded in Dhaka with an international atelier sensibility, SHIMI
+              brings together authentic skincare, refined cosmetics, fine
+              jewellery, timepieces, and fluid wardrobe staples under one calm,
+              trustworthy roof.
             </p>
           </div>
 
@@ -78,7 +78,7 @@ export default function AboutPage() {
             <div className="relative aspect-[1182/568] w-full overflow-hidden rounded-[2px]">
               <Image
                 src="/images/hero-beauty.jpg"
-                alt="Maison Aurelia warm ivory atelier interior and curated collection"
+                alt="SHIMI warm ivory atelier interior and curated collection"
                 fill
                 preload
                 sizes="(max-width: 1024px) 100vw, 1184px"

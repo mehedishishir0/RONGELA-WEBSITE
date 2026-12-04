@@ -8,7 +8,7 @@ import { EDITORIAL_CAMPAIGN } from "@/data/homepage.data";
 
 export function EditorialCampaign() {
   return (
-    <section className="bg-aurelia-editorial relative overflow-hidden border-y border-[#E2D5D8] py-10 lg:py-14">
+    <section className="bg-aurelia-editorial relative hidden overflow-hidden border-y border-[#E2D5D8] py-10 md:block lg:py-14">
       <OrganicCurvesBackdrop variant="editorial" />
 
       <Container className="relative">

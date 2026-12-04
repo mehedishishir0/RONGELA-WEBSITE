@@ -15,7 +15,7 @@ import { Navbar } from "@/components/layout/navbar";
 export default function HomePage() {
   return (
     <div className="flex min-h-screen flex-col bg-[#FFFDF9] text-[#292426]">
-      <AnnouncementBar />
+      {/* <AnnouncementBar /> */}
       <Navbar />
 
       <main className="flex-1">
