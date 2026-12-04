@@ -253,7 +253,13 @@ export function Navbar() {
       {/* Mobile Navigation Drawer */}
       <Sheet open={isMobileNavOpen} onOpenChange={setIsMobileNavOpen}>
         <SheetContent side="left" className="gap-6">
-          <SheetTitle>MAISON AURELIA</SheetTitle>
+          <SheetTitle className="flex items-center">
+            <BrandLogo
+              tone="burgundy"
+              className="h-9 sm:h-10"
+              onClick={() => setIsMobileNavOpen(false)}
+            />
+          </SheetTitle>
           <nav aria-label="Mobile navigation" className="flex flex-col gap-3">
             {NAV_ITEMS.map((item) => (
               <Link

@@ -33,7 +33,7 @@ export function NewsletterSection() {
           </span>
 
           <h2 className="font-serif text-[32px] font-semibold leading-[38px] tracking-[-0.25px] text-[#632D42] sm:text-[36px] sm:leading-[42px]">
-            Join the Aurelia Journal
+            Join the SHIMI Journal
           </h2>
 
           <p className="max-w-[448px] text-[14px] font-normal leading-[22px] text-[#38091E]">

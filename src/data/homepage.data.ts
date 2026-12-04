@@ -221,12 +221,12 @@ export const NEW_ARRIVALS_PRODUCTS: Product[] = [
   },
   {
     id: "new-pearl-hoops",
-    title: "Aurelia Pearl Drop Hoops",
+    title: "SHIMI Pearl Drop Hoops",
     category: "JEWELLERY",
     price: 3120,
     originalPrice: 3900,
     image: "/images/product-pearl-hoops.jpg",
-    imageAlt: "Aurelia Pearl Drop Hoops",
+    imageAlt: "SHIMI Pearl Drop Hoops",
     href: ROUTES.NEW_ARRIVALS,
     badge: { label: "-20%", variant: "discount" },
   },
@@ -273,7 +273,7 @@ export const EDITORIAL_CAMPAIGN: EditorialCampaign = {
   ctaHref: ROUTES.COSMETICS,
   image: "/images/campaign-beauty-redefined.jpg",
   imageAlt:
-    "Maison Aurelia luxury lipstick, rosehip serum, and crystal perfume flacon on blush satin",
+    "SHIMI luxury lipstick, rosehip serum, and crystal perfume flacon on blush satin",
 };
 
 export const BEST_SELLER_PRODUCTS: Product[] = [
@@ -453,7 +453,7 @@ export const SOCIAL_GALLERY_ITEMS: SocialGalleryItem[] = [
   {
     id: "social-1",
     image: "/images/product-satin-wrap-dress.jpg",
-    imageAlt: "Maison Aurelia community look",
+    imageAlt: "SHIMI community look",
     href: ROUTES.NEWSLETTER,
   },
   {

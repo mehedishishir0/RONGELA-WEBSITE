@@ -31,12 +31,12 @@ export async function generateMetadata(
 
   if (!category) {
     return {
-      title: "Category Not Found | Maison Aurelia",
+      title: "Category Not Found | SHIMI",
     };
   }
 
   return {
-    title: `${category.title} | Maison Aurelia`,
+    title: `${category.title} | SHIMI`,
     description: category.description,
   };
 }

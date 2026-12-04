@@ -27,21 +27,21 @@ export function Footer() {
             <div className="flex items-center gap-4 pt-1">
               <Link
                 href={ROUTES.NEWSLETTER}
-                aria-label="Maison Aurelia Instagram"
+                aria-label="SHIMI Instagram"
                 className="text-[#FFFDF9] transition-colors hover:text-[#D6B77A]"
               >
                 <InstagramIcon className="h-5 w-5" />
               </Link>
               <Link
                 href={ROUTES.NEWSLETTER}
-                aria-label="Maison Aurelia Facebook"
+                aria-label="SHIMI Facebook"
                 className="text-[#FFFDF9] transition-colors hover:text-[#D6B77A]"
               >
                 <Globe className="h-5 w-5 stroke-[1.6]" />
               </Link>
               <Link
                 href={ROUTES.NEWSLETTER}
-                aria-label="Maison Aurelia Lookbook"
+                aria-label="SHIMI Lookbook"
                 className="text-[#FFFDF9] transition-colors hover:text-[#D6B77A]"
               >
                 <Bookmark className="h-5 w-5 stroke-[1.6]" />
