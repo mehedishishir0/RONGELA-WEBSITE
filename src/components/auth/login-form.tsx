@@ -110,12 +110,12 @@ export function LoginForm() {
 
       <GoogleAuthButton
         onClick={() =>
-          setStatusMessage("Google authentication initiated for Maison Aurelia.")
+          setStatusMessage("Google authentication initiated for SHIMI.")
         }
       />
 
       <p className="pt-2 text-center text-[12px] leading-[18px] tracking-[0.1px] text-[#514347]">
-        New to Maison Aurelia?{" "}
+        New to SHIMI?{" "}
         <Link
           href="/register"
           className="font-semibold text-[#632D42] underline-offset-4 hover:underline"

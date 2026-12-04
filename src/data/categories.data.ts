@@ -22,24 +22,24 @@ const LAYERED_VERMEIL_PEARL_SET: Product = {
   href: "/category/jewellery",
   rating: { score: 4.9, count: 112 },
   department: "jewellery",
-  brand: "Maison Aurelia Atelier",
+  brand: "SHIMI Atelier",
   tone: "gold",
   inStock: true,
 };
 
 const JEWELLERY_HOOPS: Product = {
   id: "new-pearl-hoops",
-  title: "Aurelia Pearl Drop Hoops",
+  title: "SHIMI Pearl Drop Hoops",
   category: "EARRINGS",
   price: 3120,
   originalPrice: 3900,
   image: "/images/product-pearl-hoops.jpg",
-  imageAlt: "Aurelia Pearl Drop Hoops",
+  imageAlt: "SHIMI Pearl Drop Hoops",
   href: "/category/jewellery",
   badge: { label: "-20%", variant: "discount" },
   rating: { score: 4.8, count: 86 },
   department: "jewellery",
-  brand: "Maison Aurelia Atelier",
+  brand: "SHIMI Atelier",
   tone: "gold",
   inStock: true,
 };

@@ -13,16 +13,16 @@ export interface FooterLink {
 }
 
 export const SITE_CONFIG = {
-  brandName: "MAISON AURELIA",
-  title: "Maison Aurelia | Luxury Beauty, Jewellery, Timepieces & Fashion",
+  brandName: "SHIMI",
+  title: "SHIMI | Luxury Beauty, Jewellery, Timepieces & Fashion",
   description:
     "An international women's beauty, jewellery, timepiece, and fashion destination curated for effortless everyday elegance.",
   announcementLeft: "COMPLIMENTARY DELIVERY ACROSS BANGLADESH OVER ৳3,500",
   announcementRight: "AUTUMN ATELIER BEAUTY EDIT NOW LIVE",
   address: "Road 71, Gulshan 2, Dhaka 1212",
   phone: "+880 1711-004829",
-  instagramHandle: "@MAISONAURELIA.ATELIER",
-  copyright: "© 2026 Maison Aurelia. All rights reserved.",
+  instagramHandle: "@SHIMI.ATELIER",
+  copyright: "© 2026 SHIMI. All rights reserved.",
 } as const;
 
 export const NAV_ITEMS: NavItem[] = [
