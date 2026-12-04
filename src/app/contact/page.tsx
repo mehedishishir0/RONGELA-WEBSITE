@@ -22,9 +22,9 @@ import { Navbar } from "@/components/layout/navbar";
 import { ROUTES } from "@/constants/routes";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Maison Aurelia",
+  title: "Contact Us | SHIMI",
   description:
-    "Reach the Maison Aurelia concierge desk in Dhaka for order care, shade advice, sizing guidance, and private appointments.",
+    "Reach the SHIMI concierge desk in Dhaka for order care, shade advice, sizing guidance, and private appointments.",
 };
 
 const CONTACT_INFO_CARDS = [
@@ -43,8 +43,8 @@ const CONTACT_INFO_CARDS = [
     title: "Email Us",
     description:
       "For questions, orders, and general inquiries—our concierge replies within 4 business hours.",
-    detail: "concierge@maisonaurelia.com",
-    href: "mailto:concierge@maisonaurelia.com",
+    detail: "concierge@shimi.com",
+    href: "mailto:concierge@shimi.com",
     detailClassName: "text-[#632D42]",
   },
   {
@@ -110,7 +110,7 @@ export default function ContactPage() {
                 <div className="relative mx-auto aspect-[475/356] w-full max-w-[475px] overflow-hidden rounded-[4px] border border-[#FFFDF9] bg-[#F2E6E9] shadow-[0_12px_36px_rgba(99,45,66,0.08)] lg:ml-auto lg:mr-0">
                   <Image
                     src="/images/campaign-beauty-redefined.jpg"
-                    alt="Maison Aurelia concierge and beauty atelier"
+                    alt="SHIMI concierge and beauty atelier"
                     fill
                     preload
                     sizes="(max-width: 1024px) 100vw, 475px"
@@ -228,7 +228,7 @@ export default function ContactPage() {
                     Connect With Us
                   </h3>
                   <p className="text-[12px] leading-[18px] text-[#514347]">
-                    Follow @maisonaurelia.atelier for seasonal lookbooks and
+                    Follow @shimi.atelier for seasonal lookbooks and
                     beauty rituals.
                   </p>
                   <div className="flex flex-wrap items-center gap-2 pt-2">

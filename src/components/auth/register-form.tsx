@@ -55,8 +55,7 @@ export function RegisterForm() {
           Create Account
         </h1>
         <p className="text-[14px] font-normal leading-[22px] text-[#514347]">
-          Join Maison Aurelia to save your favourite pieces and enjoy faster
-          checkout.
+          Join SHIMI to save your favourite pieces and enjoy faster checkout.
         </p>
       </div>
 
@@ -199,7 +198,7 @@ export function RegisterForm() {
 
       <GoogleAuthButton
         onClick={() =>
-          setSuccessMessage("Google registration initiated for Maison Aurelia.")
+          setSuccessMessage("Google registration initiated for SHIMI.")
         }
       />
 

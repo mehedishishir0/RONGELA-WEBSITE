@@ -9,7 +9,7 @@ export type ShopDepartment =
   | "handbags";
 
 export type ShopBrand =
-  | "Maison Aurelia Atelier"
+  | "SHIMI Atelier"
   | "Lumière Botanics"
   | "Étoile Horology";
 

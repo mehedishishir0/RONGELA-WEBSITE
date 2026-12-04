@@ -9,7 +9,7 @@ import { Navbar } from "@/components/layout/navbar";
 import { ShopCatalog } from "@/components/shop/shop-catalog";
 
 export const metadata: Metadata = {
-  title: "Shop All Curated Pieces | Maison Aurelia",
+  title: "Shop All Curated Pieces | SHIMI",
   description:
     "Explore our complete collection across cosmetics, skincare, fine jewellery, watches, silk dresses, and leather carryalls.",
 };

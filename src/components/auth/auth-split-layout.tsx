@@ -78,7 +78,7 @@ export function AuthSplitLayout({
         <div className="mx-auto w-full max-w-[448px] py-8">{children}</div>
 
         <p className="text-center text-[12px] font-normal leading-[18px] tracking-[0.1px] text-[#514347]">
-          © 2026 Maison Aurelia · Dhaka &amp; Paris
+          © 2026 SHIMI · Dhaka &amp; Paris
         </p>
       </main>
     </div>
